@@ -20,7 +20,7 @@ source:
   sha256: 92a94161882df6b17ad00df888a65812c77e73f2e7084682870538efca8ed790  # [osx]
 
 build:
-  number: 0
+  number: 1
   # TODO: support Linux on ppc64le: https://github.com/catboost/catboost/issues/1755
   skip: true  # [ppc64le]
 
